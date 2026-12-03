@@ -1,0 +1,10 @@
+{
+ "build": 37,
+ "label": "0.12.03.37",
+ "pck": "https://raw.githubusercontent.com/Barbon371/Living-Dungeon-RPG/main/TextRPG_win_37.pck",
+ "size": 36026280,
+ "sha256": "f67304d5b4b76a44cda3da6bb321440f53c8868a0f3bb5a9d02616b662170578",
+ "godot": "4.7.2",
+ "min_apk": 26,
+ "notes": "Окно находки без зависания, кнопка «Сменить», кубик поверх экрана, ранги навыков дороже по мане"
+}
