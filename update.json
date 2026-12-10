@@ -1,0 +1,10 @@
+{
+ "build": 44,
+ "label": "0.12.10.44",
+ "pck": "https://raw.githubusercontent.com/Barbon371/Living-Dungeon-RPG/main/TextRPG_44.pck",
+ "size": 47690612,
+ "sha256": "3f9ec1168f47fb8f44fabc82e71e39f98d1ab103a0e811b702260290b6e92214",
+ "godot": "4.7.2",
+ "min_apk": 26,
+ "notes": "Артефакты забега, предел навыков воина, польза всех характеристик, окно прокачки и окно «Что нового»"
+}
