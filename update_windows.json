@@ -1,0 +1,10 @@
+{
+ "build": 49,
+ "label": "0.12.19.49",
+ "pck": "https://raw.githubusercontent.com/Barbon371/Living-Dungeon-RPG/main/TextRPG_win_49.pck",
+ "size": 48025460,
+ "sha256": "92dae6a7d2f93bc0021376dabb39ebe50a1e5a058e6198b3ed49e7c8beaa2462",
+ "godot": "4.7.2",
+ "min_apk": 26,
+ "notes": "Враги копят ману и применяют навыки; классы ровнее в игре с вещами"
+}
