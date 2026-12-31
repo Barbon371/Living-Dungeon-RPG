@@ -1,0 +1,10 @@
+{
+ "build": 58,
+ "label": "0.12.31.58",
+ "pck": "https://raw.githubusercontent.com/Barbon371/Living-Dungeon-RPG/main/TextRPG_win_58.pck",
+ "size": 88377732,
+ "sha256": "6bb2f7d7c1d8df3c57c35d94aea0f4f091f7b0f2a24f88dc5a02a758bf4b1297",
+ "godot": "4.7.2",
+ "min_apk": 26,
+ "notes": "Уменьшили портрет и меню на ПК, новые фоны всех актов и значки навыков, спасбросок удачи"
+}
